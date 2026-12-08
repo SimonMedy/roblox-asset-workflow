@@ -1,5 +1,11 @@
 # Changelog
 
+## 3.4.0 — 2026-12-08
+- Added optional reference-image modeling QA gates informed by an audit of Yorus `blender-image-to-3d`: calibrated matching cameras, measured silhouette/landmarks, realistic gameplay pixel size, and a world-registered comparison that catches false success from bounding-box recropping.
+- Preserves non-destructive Blender HQ/GAME workflow and Roblox-specific mesh/import checks; requires honest visibility of inferred geometry and separately verified Studio results. No untested fixed IoU or polycount tolerance imported.
+- Evaluated Sculta v0.4.6 as a possible **static procedural mesh producer**; warned that importing existing GLB into Sculta loses its image textures, existing UVs, rig/animation. Does not install Sculta, replace Blender, or bundle any GPL/third-party code.
+- Added one opt-in routing line to `SKILL.md` and a lazy reference file; UV-guided texturing, audit scripts, tests and dependencies unchanged.
+
 ## 3.3.0 — 2026-11-30
 - Added a concise, optional **UV-guided image-texturing** reference. Blender UV layout + registered curvature/material guide + permitted style reference can help generate painted color atlases without replacing existing procedural/hand-painted workflows.
 - Requires in-3D seam and registration QA, editable source/masks and Roblox Studio GAME export checks; prohibits treating image-derived height/roughness/metalness as physically trustworthy by default.
